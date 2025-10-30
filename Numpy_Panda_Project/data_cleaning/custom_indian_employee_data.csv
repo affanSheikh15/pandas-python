@@ -1,0 +1,211 @@
+Emp_ID,Name,Age,Salary,Experience(Years),City,Department,Performance Rating
+1001,Gatik Seshadri,,-21709.0,,Mumbai,IT Support,
+1002,Devansh Chaudhry,53.0,-45169.0,,Surat,HR,
+1003,Ishaan Bhatia,22.0,inf,0.0,Mumbai,,
+1004,Pranay Aurora,,129788.0,,Mumbai,Marketing,2.8
+1005,Lakshay Sampath,-2.0,-23719.0,,Pune,Engineering,
+1006,Aaryahi Hayre,,inf,,Chennai,Marketing,
+1007,Tanya Hora,52.0,123444.0,10.0,Delhi,IT Support,3.0
+1008,Divij Bakshi,,43845.0,5.0,Ahmedabad,IT Support,2.8
+1009,Adah Keer,-3.0,-45522.0,,Bangalore,HR,
+1010,Baiju Khanna,-9.0,-18937.0,,Surat,Operations,4.4
+1011,Yashvi Dyal,-9.0,-10918.0,,,Finance,
+1012,Vivaan Babu,-4.0,-23688.0,32.0,Bangalore,Engineering,1.3
+1013,Ritvik Choudhry,56.0,inf,,Surat,IT Support,2.8
+1014,Vanya Apte,,51903.0,,Mumbai,Sales,
+1015,Umang Rao,,inf,38.0,Mumbai,Finance,3.0
+1016,Tanya Basak,31.0,-29666.0,16.0,Ahmedabad,Sales,
+1017,Urvi Bhavsar,,inf,7.0,Kolkata,Operations,3.8
+1018,Emir Raj,59.0,-33591.0,,Surat,IT Support,
+1019,Rhea Sehgal,26.0,76748.0,10.0,Kolkata,Operations,4.5
+1020,Heer Badal,-1.0,inf,38.0,Bangalore,IT Support,1.0
+1021,Umang Viswanathan,,-10785.0,22.0,Kolkata,Operations,
+1022,Bhamini Dayal,,inf,,Chennai,IT Support,
+1023,Dhanuk Chadha,-6.0,-22018.0,28.0,Mumbai,Operations,
+1024,Pari Sha,-3.0,inf,7.0,Hyderabad,Sales,1.5
+1025,Aaina Talwar,,inf,,Chennai,IT Support,3.1
+1026,Rati Kashyap,-3.0,-20719.0,,Kolkata,,
+1027,Heer Lal,32.0,-20414.0,20.0,Chennai,,
+1028,Kiara Raj,-6.0,129651.0,,Chennai,Engineering,1.9
+1029,Mamooty Kashyap,-8.0,-18134.0,,Hyderabad,IT Support,
+1030,Armaan Shenoy,-8.0,81065.0,,Chennai,Operations,3.0
+1031,Piya Iyer,-1.0,-19631.0,,Hyderabad,Operations,
+1032,Reyansh Ravel,-8.0,-42173.0,,Ahmedabad,Operations,4.7
+1033,Alia Dar,44.0,inf,40.0,Ahmedabad,Operations,
+1034,Shlok Kapur,,inf,,Kolkata,IT Support,
+1035,Kismat Malhotra,,inf,,Ahmedabad,Marketing,2.6
+1036,Alisha Seth,21.0,-32934.0,6.0,Mumbai,IT Support,
+1037,Ranbir Iyengar,-10.0,inf,,Bangalore,Engineering,5.0
+1038,Raghav Bala,-8.0,inf,26.0,,Operations,1.5
+1039,Tejas Garg,-3.0,-34021.0,,Chennai,IT Support,1.4
+1040,Pihu Sur,,inf,,Hyderabad,HR,3.3
+1041,Amani Kurian,53.0,-38493.0,29.0,Ahmedabad,Engineering,
+1042,Aniruddh Zacharia,44.0,43665.0,,Ahmedabad,Engineering,3.3
+1043,Nitya Chaudhuri,,-21137.0,,Kolkata,Engineering,3.3
+1044,Zaina Chana,-6.0,inf,16.0,Surat,Finance,
+1045,Fateh Reddy,32.0,-12710.0,,Ahmedabad,Operations,
+1046,Prisha Balay,50.0,-12842.0,,Hyderabad,Marketing,4.2
+1047,Zara Solanki,,inf,4.0,Delhi,,2.6
+1048,Navya Sodhi,33.0,inf,,Hyderabad,Marketing,
+1049,Kanav Sarkar,,inf,39.0,Pune,Marketing,
+1050,Purab D’Alia,,93476.0,,Mumbai,Engineering,
+1051,Navya Dube,-2.0,-25486.0,,Pune,Marketing,
+1052,Shamik Buch,47.0,149764.0,30.0,Pune,Marketing,
+1053,Biju Chandran,-2.0,inf,,Kolkata,Sales,2.1
+1054,Amani Mahajan,28.0,61693.0,,Pune,,
+1055,Yakshit Karpe,-8.0,-36095.0,25.0,Pune,Engineering,4.0
+1056,Aaryahi Sama,,-36009.0,10.0,Surat,Finance,
+1057,Anvi Kashyap,27.0,68692.0,10.0,,IT Support,3.8
+1058,Dishani Kapadia,47.0,95763.0,,Chennai,HR,
+1059,Gokul Bora,-9.0,51006.0,38.0,Chennai,Finance,3.3
+1060,Samaira Samra,,149106.0,,Surat,Operations,
+1061,Alia Walla,-3.0,-46937.0,,Pune,Marketing,3.6
+1062,Chirag Bhasin,-8.0,inf,,Pune,Sales,3.9
+1063,Keya Kalla,,-11429.0,,Surat,HR,4.5
+1064,Ojas Bala,,-11127.0,,Ahmedabad,Operations,3.0
+1065,Nitya Dutta,-10.0,inf,,Pune,Finance,
+1066,Krish Chadha,,inf,15.0,Delhi,Engineering,
+1067,Mishti Guha,,-12501.0,3.0,Hyderabad,IT Support,
+1068,Pari Kapoor,48.0,25415.0,,Ahmedabad,Finance,4.1
+1069,Baiju Raja,47.0,inf,,Mumbai,Operations,
+1070,Adira Aggarwal,40.0,-45489.0,18.0,Mumbai,Operations,2.5
+1071,Taran Thakkar,-6.0,-11578.0,,Delhi,Engineering,3.9
+1072,Ahana  Tailor,28.0,-44734.0,9.0,Bangalore,Sales,
+1073,Kanav Chacko,-2.0,131112.0,32.0,Hyderabad,Marketing,
+1074,Yuvaan Sarkar,,inf,17.0,Delhi,Engineering,
+1075,Dharmajan Kurian,,107679.0,13.0,Kolkata,Operations,
+1076,Yuvaan Cherian,40.0,68239.0,,Bangalore,Engineering,
+1077,Anahi Amble,-7.0,-13468.0,,Bangalore,IT Support,1.6
+1078,Eva Swamy,,50071.0,40.0,Surat,,2.2
+1079,Riya Datta,31.0,inf,,Ahmedabad,Marketing,1.9
+1080,Ryan Manda,,-28897.0,,Hyderabad,Finance,
+1081,Yasmin Gulati,,-33780.0,2.0,Pune,Engineering,
+1082,Oorja Hari,,116213.0,,Hyderabad,Operations,
+1083,Umang Gole,-4.0,22869.0,,Mumbai,Operations,
+1084,Piya Zachariah,-5.0,87232.0,,Kolkata,IT Support,1.1
+1085,Ivana Khare,,-15353.0,,Kolkata,Finance,
+1086,Aarav Dhar,-1.0,-33009.0,,Chennai,HR,3.8
+1087,Saanvi Chauhan,,-45668.0,,Delhi,Sales,1.3
+1088,Kiaan Samra,22.0,inf,24.0,Surat,IT Support,2.9
+1089,Aaina Kaur,33.0,inf,,Pune,Operations,1.5
+1090,Madhup Khanna,-7.0,-31563.0,30.0,Delhi,,4.1
+1091,Ela Gaba,,-44228.0,,Ahmedabad,Sales,4.9
+1092,Dhruv Halder,,50159.0,4.0,Delhi,Sales,4.4
+1093,Kavya Walla,-6.0,147704.0,,Ahmedabad,Sales,3.4
+1094,Dhanuk Raj,60.0,inf,38.0,Mumbai,Finance,
+1095,Hazel Dave,-4.0,122589.0,,Pune,Finance,2.2
+1096,Alisha Ghose,,149137.0,33.0,Surat,Operations,4.8
+1097,Anika Tata,32.0,-35551.0,,Chennai,Finance,5.0
+1098,Navya Dayal,,-46565.0,,,Finance,
+1099,Zain Subramaniam,,-36448.0,36.0,Surat,Engineering,2.5
+1100,Hridaan Khanna,33.0,50444.0,,Mumbai,HR,
+1101,Kanav Kashyap,-3.0,inf,24.0,Mumbai,Operations,3.4
+1102,Kaira Chokshi,-1.0,108505.0,,Kolkata,IT Support,1.5
+1103,Ahana  Manda,24.0,-49930.0,,Hyderabad,Engineering,
+1104,Ishaan Kannan,-7.0,inf,33.0,Mumbai,Finance,1.7
+1105,Saksham Jaggi,,-12534.0,,Surat,Finance,1.2
+1106,Jivika Chauhan,,inf,,Mumbai,Finance,
+1107,Romil Choudhury,40.0,-22581.0,,Delhi,,
+1108,Hansh Varughese,56.0,inf,4.0,Hyderabad,Sales,
+1109,Bhavin Ramakrishnan,-10.0,inf,,Bangalore,Engineering,
+1110,Jivin Lanka,,91251.0,,Mumbai,Marketing,
+1111,Darshit Khalsa,-6.0,-14349.0,13.0,Hyderabad,IT Support,
+1112,Aayush Sarna,57.0,inf,,,Operations,
+1113,Tara Subramanian,-8.0,inf,,Chennai,Operations,
+1114,Lagan Mangat,,-43446.0,,Chennai,Finance,1.6
+1115,Renee Sampath,23.0,inf,,Delhi,IT Support,
+1116,Purab D’Alia,,-13630.0,5.0,Bangalore,HR,5.0
+1117,Advika Vohra,-6.0,33904.0,25.0,Delhi,HR,2.4
+1118,Kismat Iyer,,119508.0,,Chennai,Engineering,
+1119,Rania Grover,,inf,9.0,Hyderabad,Engineering,2.1
+1120,Shaan Grover,31.0,inf,6.0,,Sales,
+1121,Vivaan Raj,,29816.0,,Bangalore,HR,
+1122,Vanya Mangat,-4.0,-36411.0,33.0,Bangalore,Marketing,1.2
+1123,Manikya Chaudhary,,45904.0,15.0,,Finance,
+1124,Hunar Warrior,,-43883.0,,Bangalore,Sales,4.8
+1125,Riaan Andra,,inf,,Delhi,Finance,4.4
+1126,Vritika Ramaswamy,-7.0,inf,,Kolkata,HR,
+1127,Aaina Andra,,80594.0,27.0,Pune,Engineering,
+1128,Ivana Hora,53.0,148336.0,,,IT Support,
+1129,Trisha Dara,,-13165.0,,,Sales,1.2
+1130,Akarsh Saini,,73260.0,28.0,Kolkata,IT Support,
+1131,Zain Sani,-9.0,-19956.0,24.0,Pune,IT Support,3.2
+1132,Akarsh Ramesh,43.0,inf,,Surat,IT Support,
+1133,Ayesha Rastogi,-4.0,-35473.0,36.0,Hyderabad,Operations,
+1134,Sara Sekhon,22.0,-10676.0,23.0,Surat,IT Support,
+1135,Shray Anand,,-25317.0,23.0,Mumbai,HR,1.6
+1136,Samaira Das,-2.0,inf,,Ahmedabad,HR,2.5
+1137,Charvi Kumer,,inf,,Kolkata,Operations,1.9
+1138,Aayush Gokhale,-2.0,-20664.0,,Bangalore,Operations,2.7
+1139,Aarush Bandi,,32160.0,16.0,Chennai,Finance,3.6
+1140,Aarna Swamy,,123474.0,8.0,Kolkata,,
+1141,Nirvaan Shere,,inf,1.0,Delhi,Finance,4.3
+1142,Heer Johal,,120142.0,,Mumbai,HR,
+1143,Adah Bhasin,51.0,127114.0,,Mumbai,Marketing,3.6
+1144,Amani De,,inf,,Delhi,IT Support,4.8
+1145,Nirvaan Loke,-6.0,32108.0,26.0,Bangalore,,3.9
+1146,Arhaan Tara,45.0,110212.0,,Pune,HR,
+1147,Vidur Roy,,-26714.0,7.0,Pune,Marketing,3.2
+1148,Abram Venkataraman,,29602.0,,Bangalore,Sales,5.0
+1149,Ishita Din,29.0,-15127.0,4.0,Mumbai,Sales,1.5
+1150,Aaina Barman,56.0,-45768.0,,,Sales,
+1151,Jiya Sahni,,46655.0,0.0,Ahmedabad,Operations,
+1152,Nirvi Aurora,-2.0,137299.0,40.0,Pune,IT Support,3.0
+1153,Mehul Sehgal,,inf,,Bangalore,Marketing,3.6
+1154,Pihu Lal,-1.0,inf,,Mumbai,HR,2.8
+1155,Priyansh Chaudhry,25.0,-36660.0,,Pune,,1.3
+1156,Miraya Khosla,,44617.0,18.0,,Operations,
+1157,Rati Chatterjee,-5.0,-40919.0,,Mumbai,,
+1158,Ritvik Bobal,,inf,6.0,Chennai,Operations,4.0
+1159,Mannat Savant,-2.0,inf,,,Engineering,
+1160,Akarsh Chander,,inf,24.0,Kolkata,HR,4.5
+1161,Lavanya Rama,,-45833.0,5.0,Pune,HR,4.4
+1162,Mamooty Mahal,,inf,37.0,Mumbai,Finance,
+1163,Amani Bail,,120103.0,,Hyderabad,IT Support,
+1164,Yuvaan Gill,,inf,2.0,Mumbai,Operations,
+1165,Aarav Sahni,-4.0,inf,26.0,Surat,Engineering,4.6
+1166,Ivana Deep,-2.0,-43821.0,,Mumbai,HR,4.1
+1167,Yasmin Goyal,-5.0,-42776.0,30.0,Mumbai,HR,
+1168,Sara Sandhu,-3.0,94251.0,10.0,Surat,IT Support,3.3
+1169,Dhruv Chaudry,,-49725.0,,Kolkata,Finance,2.1
+1170,Krish Yohannan,-6.0,126971.0,39.0,Ahmedabad,HR,
+1171,Chirag Verma,24.0,-43679.0,,Chennai,,2.7
+1172,Rasha Rao,,117055.0,6.0,,Sales,
+1173,Mamooty Deol,-5.0,112227.0,,Surat,IT Support,5.0
+1174,Lagan Kumar,31.0,inf,,Hyderabad,Operations,
+1175,Madhav Sem,,-31299.0,38.0,Hyderabad,Sales,
+1176,Ira Iyer,-3.0,inf,,Mumbai,Operations,4.8
+1177,Rohan Choudhury,28.0,inf,10.0,Hyderabad,Finance,
+1178,Aayush Sane,-7.0,inf,17.0,Chennai,Finance,4.5
+1179,Pranay Krishnan,,inf,,Bangalore,HR,
+1180,Nirvi Sarraf,53.0,-36439.0,,Kolkata,Marketing,3.2
+1181,Samiha Ramakrishnan,56.0,125226.0,,Delhi,,
+1182,Eva Anne,-7.0,-49811.0,6.0,Bangalore,Operations,
+1183,Kaira Tandon,,-23816.0,,,Marketing,1.7
+1184,Nakul Chaudry,48.0,33736.0,17.0,Chennai,Operations,
+1185,Alia Goda,39.0,inf,,Bangalore,HR,5.0
+1186,Eva Loke,,inf,11.0,,IT Support,
+1187,Ayesha Kurian,-6.0,inf,,Chennai,Engineering,
+1188,Nehmat Bora,-6.0,-14280.0,12.0,Bangalore,,4.0
+1189,Purab Barad,,-31727.0,,Delhi,Sales,4.9
+1190,Alisha Wagle,,inf,,Chennai,Sales,
+1191,Jayant Barad,,inf,1.0,Kolkata,,4.0
+1192,Himmat Sura,,inf,,Surat,HR,4.3
+1193,Dhanuk Savant,-3.0,78220.0,,Pune,,3.6
+1194,Indrans Ramanathan,-6.0,inf,,Surat,HR,
+1195,Khushi Hayer,-5.0,-37195.0,,Delhi,IT Support,1.2
+1196,Hansh Sood,60.0,-19932.0,,Ahmedabad,HR,1.1
+1197,Gokul Din,-5.0,inf,27.0,Ahmedabad,IT Support,3.7
+1198,Tara Rama,,-37529.0,,Mumbai,,3.1
+1199,Zoya Barad,,inf,,Bangalore,Operations,1.6
+1200,Amira Dara,,inf,24.0,Ahmedabad,HR,4.6
+1073,Kanav Chacko,-2.0,131112.0,32.0,Hyderabad,Marketing,
+1153,Mehul Sehgal,,inf,,Bangalore,Marketing,3.6
+1157,Rati Chatterjee,-5.0,-40919.0,,Mumbai,,
+1178,Aayush Sane,-7.0,inf,17.0,Chennai,Finance,4.5
+1016,Tanya Basak,31.0,-29666.0,16.0,Ahmedabad,Sales,
+1137,Charvi Kumer,,inf,,Kolkata,Operations,1.9
+1028,Kiara Raj,-6.0,129651.0,,Chennai,Engineering,1.9
+1134,Sara Sekhon,22.0,-10676.0,23.0,Surat,IT Support,
+1179,Pranay Krishnan,,inf,,Bangalore,HR,
+1023,Dhanuk Chadha,-6.0,-22018.0,28.0,Mumbai,Operations,
